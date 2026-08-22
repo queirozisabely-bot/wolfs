@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Universo da Televisão</title>
+    <style>
+        /* === CSS: Estilizando a nossa página === */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #1a1a2e;
+            color: #ffffff;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        /* Estilo da "TV" */
+        .tv-container {
+            background-color: #16213e;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            border: 4px solid #0f3460;
+            width: 90%;
+            max-width: 600px;
+        }
+
+        /* Estilo da Tela */
+        .tv-screen {
+            background-color: #000;
+            height: 300px;
+            border-radius: 10px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 20px;
+            box-shadow: inset 0 0 20px rgba(255,255,255,0.1);
+            transition: background-color 0.3s ease;
+        }
+
+        .tv-screen h2 { margin: 0; font-size: 2em; }
+        .tv-screen p { color: #ccc; font-size: 1.1em; }
+
+        /* Controles (Botões) */
+        .controls {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+
+        button {
+            background-color: #e94560;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            font-size: 1em;
+            cursor: pointer;
+            font-weight: bold;
+            transition: transform 0.2s, background-color 0.2s;
+        }
+
+        button:hover {
+            background-color: #d83a54;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- === HTML: Estrutura da Página === -->
+    <header>
+        <h1>A Evolução da Televisão 📺</h1>
+        <p>Use o controle remoto abaixo para mudar de canal!</p>
+    </header>
+
+    <div class="tv-container">
+        <!-- Tela da TV -->
+        <div class="tv-screen" id="tela">
+            <h2>Canal 1: História</h2>
+            <p>A primeira demonstração de uma TV mecânica ocorreu em 1926 por John Logie Baird.</p>
+        </div>
+
+        <!-- Botões de Controle -->
+        <div class="controls">
+            <button onclick="mudarCanal(1)">Canal 1 (História)</button>
+            <button onclick="mudarCanal(2)">Canal 2 (Anos 80)</button>
+            <button onclick="mudarCanal(3)">Canal 3 (Streaming)</button>
+        </div>
+    </div>
+
+    <!-- === JavaScript: Dando vida aos botões === -->
+    <script>
+        // Função que é chamada quando clicamos nos botões
+        function mudarCanal(canal) {
+            const tela = document.getElementById('tela');
+            
+            if (canal === 1) {
+                tela.innerHTML = `
+                    <h2>Canal 1: História da TV</h2>
+                    <p>A primeira demonstração de uma TV mecânica ocorreu em 1926 por John Logie Baird.</p>
+                `;
+                tela.style.backgroundColor = '#000'; // Cor de fundo
+            } 
+            else if (canal === 2) {
+                tela.innerHTML = `
+                    <h2>Canal 2: A Era de Ouro (Anos 80)</h2>
+                    <p>Cores vibrantes, videoclipes e o surgimento das grandes emissoras moldaram a cultura pop.</p>
+                `;
+                tela.style.backgroundColor = '#2c003e';
+            } 
+            else if (canal === 3) {
+                tela.innerHTML = `
+                    <h2>Canal 3: O Futuro (Streaming)</h2>
+                    <p>Hoje, consumimos TV sob demanda através da internet, assistindo o que queremos e quando queremos.</p>
+                `;
+                tela.style.backgroundColor = '#003049';
+            }
+        }
+    </script>
+</body>
+</html>
