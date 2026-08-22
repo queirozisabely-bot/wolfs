@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Universo da Televisão</title>
+    <title>Teen Wolf - Fã Clube</title>
     <style>
-        /* === CSS: Estilizando a nossa página === */
+        /* === CSS: Estilizando a página com o tema Teen Wolf === */
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #1a1a2e;
-            color: #ffffff;
+            background-color: #0a0a0a; /* Fundo bem escuro */
+            color: #e0e0e0;
             display: flex;
             flex-direction: column;
             align-items: center;
@@ -23,20 +23,26 @@
             margin-bottom: 20px;
         }
 
+        header h1 {
+            color: #8b0000; /* Vermelho sangue */
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
         /* Estilo da "TV" */
         .tv-container {
-            background-color: #16213e;
+            background-color: #1a1a1a;
             padding: 20px;
             border-radius: 15px;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
-            border: 4px solid #0f3460;
+            box-shadow: 0 10px 40px rgba(139, 0, 0, 0.2); /* Sombra avermelhada */
+            border: 4px solid #2d2d2d;
             width: 90%;
             max-width: 600px;
         }
 
         /* Estilo da Tela */
         .tv-screen {
-            background-color: #000;
+            background-color: #050505;
             height: 300px;
             border-radius: 10px;
             display: flex;
@@ -45,27 +51,27 @@
             justify-content: center;
             text-align: center;
             padding: 20px;
-            box-shadow: inset 0 0 20px rgba(255,255,255,0.1);
-            transition: background-color 0.3s ease;
+            box-shadow: inset 0 0 30px rgba(0,0,0,0.8);
+            transition: background-color 0.4s ease;
         }
 
-        .tv-screen h2 { margin: 0; font-size: 2em; }
-        .tv-screen p { color: #ccc; font-size: 1.1em; }
+        .tv-screen h2 { margin: 0; font-size: 1.8em; color: #ffffff; }
+        .tv-screen p { color: #cccccc; font-size: 1.1em; line-height: 1.5; }
 
         /* Controles (Botões) */
         .controls {
             display: flex;
             justify-content: center;
-            gap: 15px;
+            gap: 10px;
             margin-top: 20px;
             flex-wrap: wrap;
         }
 
         button {
-            background-color: #e94560;
+            background-color: #660000;
             color: white;
-            border: none;
-            padding: 10px 20px;
+            border: 1px solid #ff4d4d;
+            padding: 10px 15px;
             border-radius: 5px;
             font-size: 1em;
             cursor: pointer;
@@ -74,8 +80,9 @@
         }
 
         button:hover {
-            background-color: #d83a54;
+            background-color: #8b0000;
             transform: scale(1.05);
+            box-shadow: 0 0 10px rgba(255, 0, 0, 0.5);
         }
     </style>
 </head>
@@ -83,51 +90,50 @@
 
     <!-- === HTML: Estrutura da Página === -->
     <header>
-        <h1>A Evolução da Televisão 📺</h1>
-        <p>Use o controle remoto abaixo para mudar de canal!</p>
+        <h1>Teen Wolf 🐺</h1>
+        <p>Bem-vindo a Beacon Hills. Escolha o seu canal abaixo.</p>
     </header>
 
     <div class="tv-container">
         <!-- Tela da TV -->
         <div class="tv-screen" id="tela">
-            <h2>Canal 1: História</h2>
-            <p>A primeira demonstração de uma TV mecânica ocorreu em 1926 por John Logie Baird.</p>
+            <h2>A História</h2>
+            <p>Scott McCall era apenas um adolescente normal até ser mordido na floresta. Agora, ele precisa lidar com o ensino médio e sua nova vida como um Lobisomem.</p>
         </div>
 
         <!-- Botões de Controle -->
         <div class="controls">
-            <button onclick="mudarCanal(1)">Canal 1 (História)</button>
-            <button onclick="mudarCanal(2)">Canal 2 (Anos 80)</button>
-            <button onclick="mudarCanal(3)">Canal 3 (Streaming)</button>
+            <button onclick="mudarCanal(1)">A História</button>
+            <button onclick="mudarCanal(2)">O Bando</button>
+            <button onclick="mudarCanal(3)">O Sobrenatural</button>
         </div>
     </div>
 
-    <!-- === JavaScript: Dando vida aos botões === -->
+    <!-- === JavaScript: Trazendo os canais à vida === -->
     <script>
-        // Função que é chamada quando clicamos nos botões
         function mudarCanal(canal) {
             const tela = document.getElementById('tela');
             
             if (canal === 1) {
                 tela.innerHTML = `
-                    <h2>Canal 1: História da TV</h2>
-                    <p>A primeira demonstração de uma TV mecânica ocorreu em 1926 por John Logie Baird.</p>
+                    <h2>A História</h2>
+                    <p>Scott McCall era apenas um adolescente normal até ser mordido na floresta. Agora, ele precisa lidar com o ensino médio e sua nova vida como um Lobisomem.</p>
                 `;
-                tela.style.backgroundColor = '#000'; // Cor de fundo
+                tela.style.backgroundColor = '#050505'; // Escuro
             } 
             else if (canal === 2) {
                 tela.innerHTML = `
-                    <h2>Canal 2: A Era de Ouro (Anos 80)</h2>
-                    <p>Cores vibrantes, videoclipes e o surgimento das grandes emissoras moldaram a cultura pop.</p>
+                    <h2>O Bando (The Pack)</h2>
+                    <p>Scott conta com a ajuda de seu melhor amigo Stiles Stilinski, a arqueira Allison Argent, a inteligente Lydia Martin e o misterioso Derek Hale.</p>
                 `;
-                tela.style.backgroundColor = '#2c003e';
+                tela.style.backgroundColor = '#1a0d00'; // Tom levemente marrom/sombrio
             } 
             else if (canal === 3) {
                 tela.innerHTML = `
-                    <h2>Canal 3: O Futuro (Streaming)</h2>
-                    <p>Hoje, consumimos TV sob demanda através da internet, assistindo o que queremos e quando queremos.</p>
+                    <h2>O Mundo Sobrenatural</h2>
+                    <p>Beacon Hills é um farol para o sobrenatural. Além de lobisomens, a cidade atrai Banshees, Kitsunes, Coiotes, Kanimas e os temíveis Dread Doctors.</p>
                 `;
-                tela.style.backgroundColor = '#003049';
+                tela.style.backgroundColor = '#001a0d'; // Tom levemente esverdeado (lembrando o Nemeton)
             }
         }
     </script>
