@@ -3,86 +3,116 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Teen Wolf - Fã Clube</title>
+    <title>Tecnologia Atual - O Futuro Agora</title>
     <style>
-        /* === CSS: Estilizando a página com o tema Teen Wolf === */
+        /* === CSS: Estilizando a página com tema Futurista / Tech === */
+        :root {
+            --bg-color: #080b10;
+            --card-bg: #111827;
+            --accent-cyan: #00f2fe;
+            --accent-purple: #7928ca;
+            --text-color: #f3f4f6;
+        }
+
         body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #0a0a0a; /* Fundo bem escuro */
-            color: #e0e0e0;
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
             display: flex;
             flex-direction: column;
             align-items: center;
             justify-content: center;
             min-height: 100vh;
             margin: 0;
+            padding: 20px;
+            box-sizing: border-box;
         }
 
         header {
             text-align: center;
-            margin-bottom: 20px;
+            margin-bottom: 25px;
         }
 
         header h1 {
-            color: #8b0000; /* Vermelho sangue */
-            text-transform: uppercase;
-            letter-spacing: 2px;
+            font-size: 2.2em;
+            margin-bottom: 8px;
+            background: linear-gradient(135deg, var(--accent-cyan), var(--accent-purple));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
         }
 
-        /* Estilo da "TV" */
+        header p {
+            color: #9ca3af;
+            font-size: 1em;
+        }
+
+        /* Container Principal da TV */
         .tv-container {
-            background-color: #1a1a1a;
-            padding: 20px;
-            border-radius: 15px;
-            box-shadow: 0 10px 40px rgba(139, 0, 0, 0.2); /* Sombra avermelhada */
-            border: 4px solid #2d2d2d;
-            width: 90%;
-            max-width: 600px;
+            background-color: var(--card-bg);
+            padding: 25px;
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 0 50px rgba(0, 242, 254, 0.15);
+            width: 100%;
+            max-width: 650px;
+            box-sizing: border-box;
         }
 
-        /* Estilo da Tela */
+        /* Tela de Exibição */
         .tv-screen {
-            background-color: #050505;
-            height: 300px;
-            border-radius: 10px;
+            background-color: #030712;
+            min-height: 280px;
+            border-radius: 12px;
             display: flex;
             flex-direction: column;
             align-items: center;
             justify-content: center;
             text-align: center;
-            padding: 20px;
-            box-shadow: inset 0 0 30px rgba(0,0,0,0.8);
-            transition: background-color 0.4s ease;
+            padding: 25px;
+            border: 1px solid rgba(0, 242, 254, 0.2);
+            transition: all 0.3s ease;
+            box-sizing: border-box;
         }
 
-        .tv-screen h2 { margin: 0; font-size: 1.8em; color: #ffffff; }
-        .tv-screen p { color: #cccccc; font-size: 1.1em; line-height: 1.5; }
+        .tv-screen h2 {
+            margin-top: 0;
+            font-size: 1.6em;
+            color: var(--accent-cyan);
+        }
 
-        /* Controles (Botões) */
+        .tv-screen p {
+            color: #d1d5db;
+            font-size: 1.05em;
+            line-height: 1.6;
+            max-width: 500px;
+        }
+
+        /* Botões de Navegação */
         .controls {
             display: flex;
             justify-content: center;
-            gap: 10px;
+            gap: 12px;
             margin-top: 20px;
             flex-wrap: wrap;
         }
 
         button {
-            background-color: #660000;
-            color: white;
-            border: 1px solid #ff4d4d;
-            padding: 10px 15px;
-            border-radius: 5px;
-            font-size: 1em;
+            background: linear-gradient(135deg, #1f2937, #111827);
+            color: var(--text-color);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            padding: 12px 18px;
+            border-radius: 8px;
+            font-size: 0.95em;
             cursor: pointer;
-            font-weight: bold;
-            transition: transform 0.2s, background-color 0.2s;
+            font-weight: 600;
+            transition: all 0.25s ease;
         }
 
         button:hover {
-            background-color: #8b0000;
-            transform: scale(1.05);
-            box-shadow: 0 0 10px rgba(255, 0, 0, 0.5);
+            border-color: var(--accent-cyan);
+            color: var(--accent-cyan);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 242, 254, 0.2);
         }
     </style>
 </head>
@@ -90,50 +120,50 @@
 
     <!-- === HTML: Estrutura da Página === -->
     <header>
-        <h1>Teen Wolf 🐺</h1>
-        <p>Bem-vindo a Beacon Hills. Escolha o seu canal abaixo.</p>
+        <h1>Tecnologia Atual ⚡</h1>
+        <p>Explore as principais inovações que estão transformando o mundo.</p>
     </header>
 
     <div class="tv-container">
-        <!-- Tela da TV -->
+        <!-- Tela Principal -->
         <div class="tv-screen" id="tela">
-            <h2>A História</h2>
-            <p>Scott McCall era apenas um adolescente normal até ser mordido na floresta. Agora, ele precisa lidar com o ensino médio e sua nova vida como um Lobisomem.</p>
+            <h2>🤖 Inteligência Artificial</h2>
+            <p>Modelos generativos, assistentes virtuais avançados e automação inteligente estão redefinindo como trabalhamos, estudamos e criamos conteúdo no dia a dia.</p>
         </div>
 
-        <!-- Botões de Controle -->
+        <!-- Botões do Painel -->
         <div class="controls">
-            <button onclick="mudarCanal(1)">A História</button>
-            <button onclick="mudarCanal(2)">O Bando</button>
-            <button onclick="mudarCanal(3)">O Sobrenatural</button>
+            <button onclick="mudarCanal(1)">IA & Automação</button>
+            <button onclick="mudarCanal(2)">Computação Espacial</button>
+            <button onclick="mudarCanal(3)">Energia & Conectividade</button>
         </div>
     </div>
 
-    <!-- === JavaScript: Trazendo os canais à vida === -->
+    <!-- === JavaScript: Interatividade === -->
     <script>
         function mudarCanal(canal) {
             const tela = document.getElementById('tela');
             
             if (canal === 1) {
                 tela.innerHTML = `
-                    <h2>A História</h2>
-                    <p>Scott McCall era apenas um adolescente normal até ser mordido na floresta. Agora, ele precisa lidar com o ensino médio e sua nova vida como um Lobisomem.</p>
+                    <h2>🤖 Inteligência Artificial</h2>
+                    <p>Modelos generativos, assistentes virtuais avançados e automação inteligente estão redefinindo como trabalhamos, estudamos e criamos conteúdo no dia a dia.</p>
                 `;
-                tela.style.backgroundColor = '#050505'; // Escuro
+                tela.style.borderColor = 'rgba(0, 242, 254, 0.4)';
             } 
             else if (canal === 2) {
                 tela.innerHTML = `
-                    <h2>O Bando (The Pack)</h2>
-                    <p>Scott conta com a ajuda de seu melhor amigo Stiles Stilinski, a arqueira Allison Argent, a inteligente Lydia Martin e o misterioso Derek Hale.</p>
+                    <h2>🥽 Computação Espacial & XR</h2>
+                    <p>A fusão entre o mundo físico e digital através de óculos de realidade mista e interfaces imersivas está mudando o entretenimento e o trabalho remoto.</p>
                 `;
-                tela.style.backgroundColor = '#1a0d00'; // Tom levemente marrom/sombrio
+                tela.style.borderColor = 'rgba(121, 40, 202, 0.5)';
             } 
             else if (canal === 3) {
                 tela.innerHTML = `
-                    <h2>O Mundo Sobrenatural</h2>
-                    <p>Beacon Hills é um farol para o sobrenatural. Além de lobisomens, a cidade atrai Banshees, Kitsunes, Coiotes, Kanimas e os temíveis Dread Doctors.</p>
+                    <h2>⚡ Energia Limpa & Conectividade</h2>
+                    <p>Baterias de nova geração, redes de alta velocidade (5G/6G) e cidades inteligentes impulsionam uma infraestrutura global mais sustentável e veloz.</p>
                 `;
-                tela.style.backgroundColor = '#001a0d'; // Tom levemente esverdeado (lembrando o Nemeton)
+                tela.style.borderColor = 'rgba(16, 185, 129, 0.5)';
             }
         }
     </script>
